@@ -1,0 +1,30 @@
+{
+    "reddyasish1@gmail.com": {
+        "email": "reddyasish1@gmail.com",
+        "role": "viewer",
+        "password_data": [
+            "99c17b01eac417dcf6ab3ed6deafa328",
+            "74bb63a9023d0383079eeb8570c2c6d2a05a3b40cae6510b9053db087e4fb91c"
+        ],
+        "reset_token": "LLuTk6X2dYP52IxeGLg4p_2NbW0",
+        "reset_token_expiry": 1756483065.9385402
+    },
+    "asishreddy1435@gmail.com": {
+        "email": "asishreddy1435@gmail.com",
+        "role": "viewer",
+        "password_data": [
+            "d854f8e379aa2c1378d0d006a62e3448",
+            "8796f38e67791b8f1c6d86dc3c4616cbfb9d5b6a562313d3ab9a4246a7f99f7e"
+        ],
+        "reset_token": "Ypgqno0KQNSsEVRwFhYx28g30io",
+        "reset_token_expiry": 1756483508.531604
+    },
+    "asishreddy2020@gmail.com": {
+        "email": "asishreddy2020@gmail.com",
+        "role": "admin",
+        "password_data": [
+            "19323c73f55102fdfcb285fbf17fd32b",
+            "237040059f7d141a02e1e3875bf4cff5aec1612d00c1ab1494566a975658ff3f"
+        ]
+    }
+}
